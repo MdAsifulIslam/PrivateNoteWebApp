@@ -1,0 +1,31 @@
+# Credentials and local configuration
+credential.txt
+.env
+.env.*
+!.env.example
+
+# Local accounts, notes, and uploads
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+users/
+instance/
+uploads/
+
+# Python-generated files and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.spec
+
+# Local-only image and runtime output
+asif piture.png
+*.log
+
+# Operating-system files
+.DS_Store
+Thumbs.db
